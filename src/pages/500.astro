@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const { error } = Astro.props;
+---
+
+<BaseLayout>
+  <p>
+    {error instanceof Error ? error.message : "Unknown error"}
+  </p>
+</BaseLayout>
